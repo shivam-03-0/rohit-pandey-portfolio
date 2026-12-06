@@ -1,0 +1,17 @@
+# Dependencies & build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Local source archives & OS files
+*.zip
+.DS_Store
+**/.DS_Store
+
+# Large full-length videos (host on R2/Cloudinary/Releases)
+public/videos/
+
+# Logs & local env
+*.log
+.env
+.env.local
